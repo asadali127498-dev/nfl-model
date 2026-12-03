@@ -1,6 +1,14 @@
 import nfl_data_py as nfl
+import pandas as pd
+
+# nfl_data_py's import_schedules reads habitatring.com/games.csv, which started
+# 404ing on 2026-12-03. It's the same file nflverse keeps on GitHub, so I read
+# that copy directly instead. Same columns, same rows, nothing about the model changes.
+SCHEDULES_URL = 'https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv'
+
 def load_schedules(years):
-    df = nfl.import_schedules(years)
+    df = pd.read_csv(SCHEDULES_URL)
+    df = df[df['season'].isin(years)]
     df = df[df['game_type'] == 'REG']
     df = df.sort_values('gameday')
     return df
