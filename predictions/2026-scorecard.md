@@ -1,13 +1,13 @@
 # 2026 Scorecard
 
-Updated 2026-11-24T19:15:46 (local time). I graded every number here from the prediction files exactly as I posted them, not from a re-run of the model. The Vegas numbers are the closing line from nflverse, and the Vegas win % is the moneyline with the vig taken out.
+Updated 2026-12-03T18:12:10 (local time). I graded every number here from the prediction files exactly as I posted them, not from a re-run of the model. The Vegas numbers are the closing line from nflverse, and the Vegas win % is the moneyline with the vig taken out.
 
 Each cell is model / Vegas, and lower is better for MAE and Brier. For reference, my margin MAE over the 2023-2025 test seasons was 10.17 and Vegas was 9.74. I don't think a couple of weeks says much of anything yet, so I'm treating this as a running tally.
 
 | Games | n | Straight up | Margin MAE | Brier | Total MAE | Closer than Vegas |
 |---|---|---|---|---|---|---|
-| Pre-registered only | 133 | 89-44 / 92-41 | 9.49 / 9.42 | 0.206 / 0.201 | 11.11 / 10.39 | 67 of 133 |
-| All graded games | 148 | 97-51 / 102-46 | 9.81 / 9.72 | 0.209 / 0.205 | 10.98 / 10.37 | 76 of 148 |
+| Pre-registered only | 149 | 99-50 / 103-46 | 9.35 / 9.29 | 0.206 / 0.202 | 11.13 / 10.43 | 75 of 149 |
+| All graded games | 164 | 107-57 / 113-51 | 9.65 / 9.57 | 0.209 / 0.206 | 11.02 / 10.41 | 84 of 164 |
 | Week 1 | 16 | 10-6 / 12-4 | 11.82 / 11.28 | 0.232 / 0.214 | 12.24 / 11.69 | 6 of 16 |
 | Week 2 (not pre-registered) | 15 | 8-7 / 10-5 | 12.63 / 12.33 | 0.242 / 0.239 | 9.87 / 10.23 | 9 of 15 |
 | Week 3 | 16 | 9-7 / 9-7 | 7.96 / 8.09 | 0.218 / 0.254 | 11.04 / 10.94 | 8 of 16 |
@@ -18,6 +18,7 @@ Each cell is model / Vegas, and lower is better for MAE and Brier. For reference
 | Week 9 | 15 | 14-1 / 14-1 | 9.36 / 8.80 | 0.164 / 0.121 | 12.40 / 10.10 | 6 of 15 |
 | Week 10 | 14 | 9-5 / 9-5 | 10.32 / 10.36 | 0.208 / 0.184 | 8.51 / 8.36 | 9 of 14 |
 | Week 11 | 13 | 9-4 / 9-4 | 8.78 / 7.77 | 0.194 / 0.183 | 9.91 / 10.81 | 5 of 13 |
+| Week 12 | 16 | 10-6 / 11-5 | 8.19 / 8.16 | 0.205 / 0.216 | 11.33 / 10.81 | 8 of 16 |
 
 Pre-registered means I committed that week's file before the game kicked off. I pushed the Week 2 file after its games were already played, so I'm still grading it to keep the record complete, but it doesn't count toward the top row.
 
@@ -238,5 +239,28 @@ File first committed 2026-11-18 18:17 UTC-05:00.
 | JAX @ NYG | JAX 18 - 23 NYG | -7.9 | -6.0 | +5 | 12.9 | 11.0 | 31.1% | 30.5% | JAX (no) |
 | MIN @ SF | MIN 10 - 35 SF | +5.0 | +4.5 | +25 | 20.0 | 20.5 | 62.2% | 64.4% | SF (yes) |
 | CIN @ WAS | CIN 20 - 22 WAS | -5.8 | -6.0 | +2 | 7.8 | 8.0 | 35.9% | 28.4% | CIN (no) |
+
+## Week 12
+
+File first committed 2026-11-24 19:18 UTC-05:00.
+
+| Game | Final | Model margin | Vegas line | Result | Model err | Vegas err | Model win % | Vegas win % | SU pick |
+|---|---|---|---|---|---|---|---|---|---|
+| GB @ LA | GB 13 - 26 LA | +4.6 | +2.5 | +13 | 8.4 | 10.5 | 61.3% | 55.5% | LA (yes) |
+| CHI @ DET | CHI 39 - 35 DET | +2.6 | -1.5 | -4 | 6.6 | 2.5 | 56.4% | 48.3% | DET (no) |
+| PHI @ DAL | PHI 39 - 38 DAL | +6.7 | +8.5 | -1 | 7.7 | 9.5 | 66.2% | 78.7% | DAL (no) |
+| KC @ BUF | KC 10 - 13 BUF | +3.5 | +3.0 | +3 | 0.5 | 0.0 | 58.7% | 58.5% | BUF (yes) |
+| DEN @ PIT | DEN 5 - 27 PIT | -1.6 | -4.5 | +22 | 23.6 | 26.5 | 46.0% | 32.2% | DEN (no) |
+| NO @ CIN | NO 9 - 19 CIN | +10.2 | +9.5 | +10 | 0.2 | 0.5 | 73.8% | 79.9% | CIN (yes) |
+| ATL @ MIN | ATL 14 - 28 MIN | +6.3 | +6.5 | +14 | 7.7 | 7.5 | 65.4% | 73.0% | MIN (yes) |
+| TEN @ JAX | TEN 20 - 37 JAX | +14.3 | +13.5 | +17 | 2.7 | 3.5 | 81.5% | 87.5% | JAX (yes) |
+| NYG @ IND | NYG 34 - 30 IND | -2.5 | -4.5 | -4 | 1.5 | 0.5 | 43.9% | 32.9% | NYG (yes) |
+| BAL @ HOU | BAL 23 - 26 HOU | +7.1 | +6.5 | +3 | 4.1 | 3.5 | 67.2% | 72.2% | HOU (yes) |
+| NYJ @ MIA | NYJ 23 - 12 MIA | +1.3 | -6.5 | -11 | 12.3 | 4.5 | 53.3% | 27.8% | MIA (no) |
+| NE @ LAC | NE 35 - 10 LAC | -4.6 | -3.0 | -25 | 20.4 | 22.0 | 38.6% | 38.5% | NE (yes) |
+| WAS @ ARI | WAS 27 - 17 ARI | -4.0 | -6.0 | -10 | 6.0 | 4.0 | 40.2% | 27.3% | WAS (yes) |
+| SEA @ SF | SEA 17 - 20 SF | +5.3 | -1.5 | +3 | 2.3 | 4.5 | 62.9% | 48.6% | SF (yes) |
+| LV @ CLE | LV 16 - 13 CLE | +2.2 | +6.5 | -3 | 5.2 | 9.5 | 55.6% | 70.7% | CLE (no) |
+| CAR @ TB | CAR 38 - 20 TB | +3.8 | +3.5 | -18 | 21.8 | 21.5 | 59.4% | 62.9% | TB (no) |
 
 Margins, lines, and win % are all from the home team's side, so +3.0 means the home team by 3.
