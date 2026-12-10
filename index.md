@@ -24,14 +24,14 @@ line (model / Vegas, and lower is better). The game-by-game breakdown is in the
 
 | Games | n | Straight up | Margin MAE | Brier | Total MAE |
 |---|---|---|---|---|---|
-| Pre-registered (Weeks 1, 3-5, 7-12) | 149 | 99-50 / 103-46 | 9.35 / 9.29 | 0.206 / 0.202 | 11.13 / 10.43 |
-| All graded (Weeks 1-5, 7-12) | 164 | 107-57 / 113-51 | 9.65 / 9.57 | 0.209 / 0.206 | 11.02 / 10.41 |
+| Pre-registered (Weeks 1, 3-5, 7-13) | 163 | 107-56 / 111-52 | 9.45 / 9.31 | 0.208 / 0.205 | 11.02 / 10.51 |
+| All graded (Weeks 1-5, 7-13) | 178 | 115-63 / 121-57 | 9.71 / 9.56 | 0.211 / 0.208 | 10.92 / 10.48 |
 
-Week 12 went pretty well. I went 10-6 straight up to Vegas's 11-5, we were basically tied on margin error (8.19 vs 8.16), and I beat them on Brier (0.205 vs 0.216). My 81.5% pick, TEN @ JAX, went JAX by 17 (I had them by 14.3). The rain penalty helped my totals again too. In the eight games that got it, I missed by 10.60 on average with it vs 14.60 without, and Vegas missed by 11.00. That's two weeks in a row, so I was wrong to think it was hurting me. Across everything I pre-registered I'm still a little behind Vegas on all four, but the gaps are small (margin 9.35 vs 9.29, Brier 0.206 vs 0.202).
+Week 13 was a rough one on margin. Vegas and I both went 8-6 straight up, but they beat me on margin error (9.50 vs my 10.50) and on Brier (0.230 vs 0.236). I did beat them on totals (9.84 vs 11.29), even with KC @ LA finishing at 27 and PHI @ ARI at 77. The rain penalty helped my totals for the third week in a row (7.30 error with it vs 9.74 without, Vegas 8.10). The thunderstorm game that didn't get the penalty (WAS @ TEN) finished at 47 and my total was 48.0, so missing it didn't hurt that time. Across everything I pre-registered I'm still slightly behind Vegas on all four, by small margins (straight up 107-56 vs 111-52, margin 9.45 vs 9.31).
 
-## Week 13 predictions (2026)
+## Week 14 predictions (2026)
 
-Generated 2026-12-03, before kickoff of every game listed. Every week's file
+Generated 2026-12-10, before kickoff of every game listed. Every week's file
 lives in the repo's
 [`predictions/`](https://github.com/asadali127498-dev/nfl-model/tree/main/predictions)
 folder, and each file's git commit timestamp is the actual proof of when I
@@ -39,30 +39,32 @@ posted it.
 
 | Date | Away | Home | Predicted Score | Margin | Home Win % | Total | Favorite |
 |---|---|---|---|---|---|---|---|
-| 2026-12-03 | KC | LA | KC 22.4 - 24.6 LA | +2.1 | 55.3% | 47.0 | LA |
-| 2026-12-06 | PHI | ARI | PHI 24.2 - 21.9 ARI | -2.3 | 44.3% | 46.1 | PHI |
-| 2026-12-06 | HOU | PIT | HOU 16.8 - 18.1 PIT | +1.3 | 53.2% | 34.8 | PIT |
-| 2026-12-06 | BUF | NE | BUF 26.2 - 22.1 NE | -4.1 | 40.0% | 48.3 | BUF |
-| 2026-12-06 | CAR | MIN | CAR 19.1 - 22.5 MIN | +3.5 | 58.6% | 41.6 | MIN |
-| 2026-12-06 | MIA | DEN | MIA 13.3 - 22.2 DEN | +8.9 | 71.2% | 35.5 | DEN |
-| 2026-12-06 | WAS | TEN | WAS 26.8 - 21.2 TEN | -5.6 | 36.3% | 48.0 | WAS |
-| 2026-12-06 | GB | NO | GB 23.6 - 20.7 NO | -2.8 | 43.0% | 44.3 | GB |
-| 2026-12-06 | SF | NYG | SF 27.8 - 22.1 NYG | -5.8 | 35.9% | 49.9 | SF |
-| 2026-12-06 | CIN | CLE | CIN 21.9 - 13.5 CLE | -8.3 | 30.1% | 35.4 | CIN |
-| 2026-12-06 | JAX | CHI | JAX 19.7 - 19.6 CHI | -0.1 | 49.7% | 39.3 | JAX |
-| 2026-12-06 | DET | ATL | DET 28.8 - 20.6 ATL | -8.2 | 30.4% | 49.3 | DET |
-| 2026-12-06 | LAC | TB | LAC 18.2 - 23.9 TB | +5.7 | 63.9% | 42.1 | TB |
-| 2026-12-07 | DAL | SEA | DAL 19.0 - 22.7 SEA | +3.7 | 59.1% | 41.7 | SEA |
+| 2026-12-10 | MIN | NE | MIN 19.9 - 21.1 NE | +1.2 | 52.9% | 41.0 | NE |
+| 2026-12-13 | IND | PHI | IND 21.3 - 22.7 PHI | +1.4 | 53.5% | 44.0 | PHI |
+| 2026-12-13 | BUF | GB | BUF 27.7 - 23.8 GB | -3.9 | 40.4% | 51.5 | BUF |
+| 2026-12-13 | LA | SF | LA 22.3 - 27.4 SF | +5.1 | 62.5% | 49.6 | SF |
+| 2026-12-13 | NYG | SEA | NYG 13.9 - 21.1 SEA | +7.3 | 67.5% | 35.0 | SEA |
+| 2026-12-13 | HOU | WAS | HOU 24.6 - 21.6 WAS | -3.0 | 42.6% | 46.2 | HOU |
+| 2026-12-13 | DEN | NYJ | DEN 25.1 - 19.6 NYJ | -5.5 | 36.7% | 44.7 | DEN |
+| 2026-12-13 | LAC | LV | LAC 18.6 - 22.5 LV | +3.9 | 59.5% | 41.1 | LV |
+| 2026-12-13 | TEN | DET | TEN 19.3 - 30.9 DET | +11.7 | 76.7% | 50.2 | DET |
+| 2026-12-13 | ATL | CLE | ATL 13.1 - 16.9 CLE | +3.9 | 59.5% | 30.0 | CLE |
+| 2026-12-13 | CHI | MIA | CHI 28.6 - 16.5 MIA | -12.1 | 22.5% | 45.1 | CHI |
+| 2026-12-13 | KC | CIN | KC 22.5 - 20.7 CIN | -1.9 | 45.3% | 43.2 | KC |
+| 2026-12-13 | NO | CAR | NO 15.0 - 19.9 CAR | +4.9 | 62.1% | 34.9 | CAR |
+| 2026-12-13 | TB | BAL | TB 23.0 - 23.3 BAL | +0.4 | 50.9% | 46.3 | BAL |
+| 2026-12-14 | PIT | JAX | PIT 21.2 - 24.2 JAX | +2.9 | 57.2% | 45.4 | JAX |
 
-All 14 games posted before kickoff, including tonight's KC @ LA (BAL, IND, LV, and NYJ are on bye).
-Five totals have my 8 point rain/snow penalty (HOU @ PIT, MIA @ DEN, CIN @ CLE,
-JAX @ CHI, DAL @ SEA). I also found the opposite problem: WAS @ TEN's forecast
-says "Showers And Thunderstorms," but it got no penalty because my check only
-looks for the words "rain" and "snow." The details are in the
-[week 13 file](https://github.com/asadali127498-dev/nfl-model/blob/main/predictions/2026-week13.md).
+All 15 games posted before kickoff, including tonight's MIN @ NE (ARI and DAL are on bye).
+Four totals have my 8 point rain penalty (NYG @ SEA, ATL @ CLE, KC @ CIN, NO @ CAR),
+and two games with thunderstorms in the forecast (PIT @ JAX and CHI @ MIA) got
+no penalty because my check only looks for the words "rain" and "snow." The
+details are in the
+[week 14 file](https://github.com/asadali127498-dev/nfl-model/blob/main/predictions/2026-week14.md).
 
 ### Previous weeks
 
+- [Week 13](https://github.com/asadali127498-dev/nfl-model/blob/main/predictions/2026-week13.md): all 14 games posted before kickoff.
 - [Week 12](https://github.com/asadali127498-dev/nfl-model/blob/main/predictions/2026-week12.md): all 16 games posted before kickoff.
 - [Week 11](https://github.com/asadali127498-dev/nfl-model/blob/main/predictions/2026-week11.md): all 13 games posted before kickoff.
 - [Week 10](https://github.com/asadali127498-dev/nfl-model/blob/main/predictions/2026-week10.md): all 14 games posted before kickoff.
