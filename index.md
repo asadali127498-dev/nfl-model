@@ -24,14 +24,14 @@ line (model / Vegas, and lower is better). The game-by-game breakdown is in the
 
 | Games | n | Straight up | Margin MAE | Brier | Total MAE |
 |---|---|---|---|---|---|
-| Pre-registered (Weeks 1, 3-5, 7-15) | 194 | 126-68 / 130-64 | 9.45 / 9.33 | 0.207 / 0.206 | 11.15 / 10.36 |
-| All graded (Weeks 1-5, 7-15) | 209 | 134-75 / 140-69 | 9.68 / 9.55 | 0.210 / 0.208 | 11.06 / 10.35 |
+| Pre-registered (Weeks 1, 3-5, 7-16) | 210 | 137-73 / 144-66 | 9.39 / 9.20 | 0.208 / 0.202 | 11.13 / 10.39 |
+| All graded (Weeks 1-5, 7-16) | 225 | 145-80 / 154-71 | 9.61 / 9.41 | 0.210 / 0.205 | 11.05 / 10.38 |
 
-Week 15 was my best week against Vegas in a while. I went 10-6 straight up to their 9-7, which is the first week I've beaten them straight up since week 5. My margin error was slightly better (8.34 vs 8.41) and my Brier was much better (0.209 vs 0.244). Totals were my weak spot (9.15 vs 7.38), and the one snow penalty (CHI @ BUF) hurt, since I had 42.0 and it finished at 62. Across everything I pre-registered I'm still a little behind Vegas, but the Brier gap is almost gone (0.207 vs 0.206).
+Week 16 was a rough one against Vegas. They went 14-2 straight up to my 11-5, and beat me on margin error (7.66 vs my 8.73) and on Brier (0.165 vs 0.213). Totals were the one bright spot, basically even (10.90 vs 10.75), and the rain penalty helped in 3 of its 4 games. Across everything I pre-registered I'm now 7 games behind Vegas straight up (137-73 vs 144-66) and a little behind on the rest (margin 9.39 vs 9.20, Brier 0.208 vs 0.202).
 
-## Week 16 predictions (2026)
+## Week 17 predictions (2026)
 
-Generated 2026-12-24, before kickoff of every game listed. Every week's file
+Generated 2026-12-29, before kickoff of every game listed. Every week's file
 lives in the repo's
 [`predictions/`](https://github.com/asadali127498-dev/nfl-model/tree/main/predictions)
 folder, and each file's git commit timestamp is the actual proof of when I
@@ -39,31 +39,30 @@ posted it.
 
 | Date | Away | Home | Predicted Score | Margin | Home Win % | Total | Favorite |
 |---|---|---|---|---|---|---|---|
-| 2026-12-24 | HOU | PHI | HOU 20.0 - 14.8 PHI | -5.2 | 37.3% | 34.7 | HOU |
-| 2026-12-25 | GB | CHI | GB 21.3 - 25.4 CHI | +4.1 | 60.0% | 46.8 | CHI |
-| 2026-12-25 | BUF | DEN | BUF 27.1 - 22.8 DEN | -4.2 | 39.5% | 49.9 | BUF |
-| 2026-12-25 | LA | SEA | LA 15.2 - 19.6 SEA | +4.4 | 60.7% | 34.8 | SEA |
-| 2026-12-26 | CIN | IND | CIN 26.6 - 23.3 IND | -3.3 | 41.7% | 49.9 | CIN |
-| 2026-12-26 | WAS | MIN | WAS 18.6 - 23.5 MIN | +5.0 | 62.2% | 42.1 | MIN |
-| 2026-12-27 | JAX | DAL | JAX 28.6 - 23.8 DAL | -4.7 | 38.3% | 52.4 | JAX |
-| 2026-12-27 | CAR | PIT | CAR 19.6 - 19.1 PIT | -0.5 | 48.8% | 38.7 | CAR |
-| 2026-12-27 | SF | KC | SF 27.4 - 23.8 KC | -3.6 | 41.1% | 51.1 | SF |
-| 2026-12-27 | NE | NYJ | NE 23.5 - 20.6 NYJ | -2.9 | 42.8% | 44.2 | NE |
-| 2026-12-27 | TEN | LV | TEN 23.2 - 23.2 LV | -0.0 | 49.9% | 46.4 | LV |
-| 2026-12-27 | LAC | MIA | LAC 22.7 - 20.8 MIA | -1.9 | 45.3% | 43.4 | LAC |
-| 2026-12-27 | CLE | BAL | CLE 15.3 - 16.8 BAL | +1.6 | 53.9% | 32.1 | BAL |
-| 2026-12-27 | TB | ATL | TB 20.9 - 20.9 ATL | +0.0 | 50.0% | 41.8 | ATL |
-| 2026-12-27 | ARI | NO | ARI 19.8 - 24.6 NO | +4.9 | 62.0% | 44.4 | NO |
-| 2026-12-28 | NYG | DET | NYG 21.6 - 28.7 DET | +7.0 | 67.0% | 50.3 | DET |
+| 2026-12-31 | BAL | CIN | BAL 22.0 - 28.5 CIN | +6.5 | 65.8% | 50.4 | CIN |
+| 2027-01-02 | WAS | JAX | WAS 20.1 - 27.3 JAX | +7.2 | 67.4% | 47.4 | JAX |
+| 2027-01-02 | KC | LAC | KC 24.6 - 17.0 LAC | -7.6 | 31.7% | 41.7 | KC |
+| 2027-01-03 | DEN | NE | DEN 22.7 - 22.3 NE | -0.4 | 49.0% | 45.0 | DEN |
+| 2027-01-03 | DET | CHI | DET 23.2 - 25.0 CHI | +1.8 | 54.5% | 48.1 | CHI |
+| 2027-01-03 | LV | ARI | LV 24.5 - 21.8 ARI | -2.8 | 43.1% | 46.3 | LV |
+| 2027-01-03 | PIT | TEN | PIT 22.9 - 20.3 TEN | -2.5 | 43.7% | 43.2 | PIT |
+| 2027-01-03 | LA | TB | LA 24.5 - 21.0 TB | -3.5 | 41.5% | 45.5 | LA |
+| 2027-01-03 | PHI | SF | PHI 13.8 - 26.7 SF | +12.9 | 78.9% | 40.5 | SF |
+| 2027-01-03 | BUF | MIA | BUF 31.6 - 18.1 MIA | -13.5 | 20.0% | 49.7 | BUF |
+| 2027-01-03 | NYG | DAL | NYG 24.5 - 26.6 DAL | +2.2 | 55.4% | 51.1 | DAL |
+| 2027-01-03 | IND | CLE | IND 17.9 - 20.8 CLE | +2.9 | 57.3% | 38.6 | CLE |
+| 2027-01-03 | SEA | CAR | SEA 24.1 - 21.7 CAR | -2.4 | 44.0% | 45.9 | SEA |
+| 2027-01-03 | NO | ATL | NO 21.3 - 18.7 ATL | -2.6 | 43.5% | 40.0 | NO |
+| 2027-01-03 | MIN | NYJ | MIN 15.8 - 16.9 NYJ | +1.0 | 52.6% | 32.7 | NYJ |
+| 2027-01-04 | HOU | GB | HOU 17.2 - 20.2 GB | +3.0 | 57.6% | 37.4 | GB |
 
-All 16 games posted before kickoff, including tonight's HOU @ PHI and the three Christmas Day games.
-Four totals have my rain/snow penalty (HOU @ PHI, LA @ SEA, CAR @ PIT, CLE @ BAL),
-and LAC @ MIA has thunderstorms in the forecast but got none because my check
-only looks for the words "rain" and "snow." The details are in the
-[week 16 file](https://github.com/asadali127498-dev/nfl-model/blob/main/predictions/2026-week16.md).
+All 16 games posted before kickoff, including Thursday night's BAL @ CIN. The games on Jan 2 to 4 have 2027 dates, but they're still part of the 2026 season.
+Three totals have my rain/snow penalty (PHI @ SF, MIN @ NYJ, HOU @ GB). The details are in the
+[week 17 file](https://github.com/asadali127498-dev/nfl-model/blob/main/predictions/2026-week17.md).
 
 ### Previous weeks
 
+- [Week 16](https://github.com/asadali127498-dev/nfl-model/blob/main/predictions/2026-week16.md): all 16 games posted before kickoff.
 - [Week 15](https://github.com/asadali127498-dev/nfl-model/blob/main/predictions/2026-week15.md): all 16 games posted before kickoff.
 - [Week 14](https://github.com/asadali127498-dev/nfl-model/blob/main/predictions/2026-week14.md): all 15 games posted before kickoff.
 - [Week 13](https://github.com/asadali127498-dev/nfl-model/blob/main/predictions/2026-week13.md): all 14 games posted before kickoff.
